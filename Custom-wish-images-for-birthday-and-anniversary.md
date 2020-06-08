@@ -1,4 +1,4 @@
-TODO
+Under **WISHING_APP_HOME** lets create **data** folder, under data folder lets create the following structure
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/image_folder.png)
 
