@@ -10,6 +10,7 @@ Following keys needs to be defined.
 
 ![](https://github.com/mnadeem/wishing-app/blob/master/docs/image_configurations.png)
 
+Add the following to your `application.properties`
 ```
 app.anniversary.years_count=5
 app.anniversary.year1.image_count=5
@@ -19,8 +20,9 @@ app.anniversary.year4.image_count=5
 app.anniversary.year5.image_count=5
 app.anniversary.default.image_count=5
 ```
+`app.anniversary.years_count=5` means there are 5 folders for anniversary, start from 1, then to 2, and 3, and 4 and 5
 
-And load images from data folder and the following property into application.properties.
+And load images from data folder and the following property into `application.properties`.
 
 ```
 app.image.base_path=file:data/images
