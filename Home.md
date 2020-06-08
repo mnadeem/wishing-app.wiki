@@ -58,4 +58,6 @@ logging.file.name=logs/wishing-app.log
 
 And that's it, you are good to go. Double click the **wishing-app-2.0.0**
 
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/app_running.png)
+
 Alternatively you can go to command prompt and execute the `java -jar wishing-app-2.0.0.jar` command
