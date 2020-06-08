@@ -49,8 +49,8 @@ app.hire2.column=4
 
 
 #### Note
-**Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
-You may optionally define workbook level configuration for `app.name<index>.from` and `app.name<index>.cc`
+1. **Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
+2. You may optionally define workbook level configuration for `app.name<index>.from` and `app.name<index>.cc`
 
 ## Various Options
 
