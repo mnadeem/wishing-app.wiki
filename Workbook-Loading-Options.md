@@ -41,8 +41,8 @@ app.email2.column=2
 app.dob2.column=3
 app.hire2.column=4
 
-#app.name1.from=donotreply@nowhere.com
-#app.name1.cc=
+#app.name2.from=donotreply@nowhere.com
+#app.name2.cc=
 
 ```
 
