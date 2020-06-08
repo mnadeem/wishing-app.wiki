@@ -39,5 +39,8 @@ spring.mail.protocol=smtp
 
 ## Logging Level Configurations
 
+* `logging.level.com.github` : Defines the loging level for wishing app, can be changed to TRACE , DEBUG, INFO
+* `logging.file.name`  : Defines the file name log file. Potential value could be `logs/wishing-app.log`
+
 ## Next
 **[Various Options To Run](https://github.com/mnadeem/wishing-app/wiki/Running)**
