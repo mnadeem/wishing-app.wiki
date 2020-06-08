@@ -38,3 +38,7 @@ In general `app.anniversary.year<index>.image_count=x` means there are **x** ima
 * `app.anniversary.year3.image_count` : number of images for year 3
 * `app.anniversary.year4.image_count` : number of images for year 4
 * `app.anniversary.year5.image_count` : number of images for year 5
+
+
+## Next
+**[Workbook Loading Options](https://github.com/mnadeem/wishing-app/wiki/Workbook-Loading-Options)**
