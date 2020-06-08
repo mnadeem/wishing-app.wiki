@@ -21,6 +21,9 @@ Application to send birthday and anniversary wish emails easily and elegantly (D
 # Getting Started
 ### Step 1: Download
 Download the [binary](https://github.com/mnadeem/wishing-app/releases/tag/v2.0_release) from the release and place it under a folder ( `E:\wishing-app` for example) lets call it **WISHING_APP_HOME**
+
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/initial_app.png)
+
 ### Step 2: Configure
 
 Place the excel file (With minimum name, email, dob and hire date columns) under WISHING_APP_HOME
