@@ -55,7 +55,9 @@ spring.mail.debug=true
 
 logging.file.name=logs/wishing-app.log
 ```
-The above configuration would run the job every day at **10:00 AM**, if you want to change the schedule add `app.schedule.corn` the property in `application.properties` for example, following would kick off the job daily at **12:30**
+The above configuration would run the job every day at **10:00 AM**, if you want to change the schedule, add `app.schedule.corn` property in `application.properties`. 
+
+For example, following would kick off the job daily at **12:30**
 
 ```
 app.schedule.corn = 0 30 12 * * ?
