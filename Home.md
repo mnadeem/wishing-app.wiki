@@ -1,4 +1,3 @@
-# Wishing Application
 Application to send birthday and anniversary wish emails easily and elegantly (Download and go).
 
 # Why
