@@ -1,4 +1,4 @@
-Application to send birthday and anniversary wish emails easily and elegantly (Download and go).
+Application to send birthday and anniversary wish emails easily and elegantly (Download, Configure and go).
 
 # Why
 * Does it job (Sending Birthday and anniversary email wishes) very elegantly
@@ -51,6 +51,8 @@ spring.mail.debug=true
 
 logging.file.name=logs/wishing-app.log
 ```
+### Step 2: Go
+
 And that's it, you are good to go. Double click the **wishing-app-2.0.0**
 
 Alternatively you can go to command prompt and execute the `java -jar wishing-app-2.0.0.jar` command
