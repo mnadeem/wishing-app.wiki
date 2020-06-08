@@ -6,6 +6,12 @@ Under data folder lets create the following structure
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/image_folder.png)
 
+Add the following property into `application.properties` file to provide the base location where images are loaded
+
+```
+app.image.base_path=file:data/images
+```
+
 Following keys needs to be defined.
 
 ![](https://github.com/mnadeem/wishing-app/blob/master/docs/image_configurations.png)
@@ -26,8 +32,3 @@ app.anniversary.default.image_count=5
 
 In general `app.anniversary.year<index>.image_count=x` means there are **x** images under folder **index** of **images/anniversary**
 
-And load images from data folder and the following property into `application.properties`.
-
-```
-app.image.base_path=file:data/images
-```
