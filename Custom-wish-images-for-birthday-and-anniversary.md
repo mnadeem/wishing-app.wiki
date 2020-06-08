@@ -9,3 +9,19 @@ Under data folder lets create the following structure
 Following keys needs to be defined.
 
 ![](https://github.com/mnadeem/wishing-app/blob/master/docs/image_configurations.png)
+
+```
+app.anniversary.years_count=5
+app.anniversary.year1.image_count=5
+app.anniversary.year2.image_count=5
+app.anniversary.year3.image_count=5
+app.anniversary.year4.image_count=5
+app.anniversary.year5.image_count=5
+app.anniversary.default.image_count=5
+```
+
+And load images from data folder and the following property into application.properties.
+
+```
+app.image.base_path=file:data/images
+```
