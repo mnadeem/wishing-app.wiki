@@ -75,3 +75,7 @@ And that's it, you are good to go. Double click the **wishing-app-2.0.0**
 Alternatively you can go to command prompt and execute the `java -jar wishing-app-2.0.0.jar` command
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/app_cp.png)
+
+## Next 
+
+**[Details on customizing images](https://github.com/mnadeem/wishing-app/wiki/Custom-wish-images-for-birthday-and-anniversary)**
