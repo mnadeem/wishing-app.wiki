@@ -20,7 +20,7 @@ app.anniversary.year4.image_count=5
 app.anniversary.year5.image_count=5
 app.anniversary.default.image_count=5
 ```
-`app.anniversary.years_count=5` means there are 5 folders for anniversary, start from 1, then to 2, and 3, and 4 and 5
+`app.anniversary.years_count=5` means there are **5** folders for anniversary, starting from **1**, then to **2**, and then **3**, and **4** and **5**
 
 And load images from data folder and the following property into `application.properties`.
 
