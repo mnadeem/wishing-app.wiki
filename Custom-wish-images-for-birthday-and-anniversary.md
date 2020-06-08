@@ -8,6 +8,8 @@ Under data folder lets create the following structure
 
 Add the following property into `application.properties` file to provide the base location where images are loaded
 
+***Note :*** **file:** prefix is very important
+
 ```
 app.image.base_path=file:data/images
 ```
