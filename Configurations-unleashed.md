@@ -1,16 +1,16 @@
 There are various configurations
 
-# Image Configurations
+## Image Configurations
 
 Refer [this](https://github.com/mnadeem/wishing-app/wiki/Custom-wish-images-for-birthday-and-anniversary) for more details.
 
-# Workbook Configurations
+## Workbook Configurations
 
 Refer [this](https://github.com/mnadeem/wishing-app/wiki/Workbook-Loading-Options) for more details.
 
-# SMTP Configurations
+## SMTP Configurations
 
-# Application Level Configurations
+## Application Level Configurations
 
 ## Next
 **[Various Options To Run](https://github.com/mnadeem/wishing-app/wiki/Running)**
