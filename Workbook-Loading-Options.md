@@ -52,6 +52,8 @@ app.hire2.column=4
 1. **Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
 2. You may optionally define workbook level configuration for `app.name<index>.from` and `app.name<index>.cc`
 
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/workbook_configurations.png)
+
 ## Various Options
 
 1. We can load birthday report (name, email, dob) and anniversary (name, email, hire) report in separate excel files
