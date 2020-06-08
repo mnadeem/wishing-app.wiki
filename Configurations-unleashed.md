@@ -30,6 +30,13 @@ spring.mail.protocol=smtp
 
 ## Application Level Configurations
 
+* `app.schedule.corn` : Defines how frequently the the job should send the email, it should be at max once a day, default value is `0 0 10 * * *` runs everyday @ 10:00 AM
+* `app.stop_on.load_error` :  Defines if application should stop on error on continue, default is false.
+* `app.pool.thread.core_size` : Defines the core thread pool size for scheduler, default is 5
+* `app.pool.thread.max_size` : Defines the max thread pool size for scheduler, default is 10
+* `app.mailer.birthday.enabled` : Define weather birthday mailers should be sent, default is true.
+* `app.mailer.anniversary.enabled` : Define weather anniversary mailers should be sent, default is true.
+
 ## Logging Level Configurations
 
 ## Next
