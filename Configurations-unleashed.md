@@ -2,8 +2,11 @@ There are various configurations
 
 # Image Configurations
 
+Refer [this](https://github.com/mnadeem/wishing-app/wiki/Custom-wish-images-for-birthday-and-anniversary) for more details.
 
 # Workbook Configurations
+
+Refer [this](https://github.com/mnadeem/wishing-app/wiki/Workbook-Loading-Options) for more details.
 
 # SMTP Configurations
 
