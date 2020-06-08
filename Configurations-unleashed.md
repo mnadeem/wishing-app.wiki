@@ -30,5 +30,7 @@ spring.mail.protocol=smtp
 
 ## Application Level Configurations
 
+## Logging Level Configurations
+
 ## Next
 **[Various Options To Run](https://github.com/mnadeem/wishing-app/wiki/Running)**
