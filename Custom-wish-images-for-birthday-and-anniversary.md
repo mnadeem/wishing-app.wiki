@@ -32,3 +32,9 @@ app.anniversary.default.image_count=5
 
 In general `app.anniversary.year<index>.image_count=x` means there are **x** images under folder **index** of **images/anniversary**
 
+`app.anniversary.years_count=5` warrants defining the following five properties.
+* `app.anniversary.year1.image_count` : number of images for year 1
+* `app.anniversary.year2.image_count` : number of images for year 2
+* `app.anniversary.year3.image_count` : number of images for year 3
+* `app.anniversary.year4.image_count` : number of images for year 4
+* `app.anniversary.year5.image_count` : number of images for year 5
