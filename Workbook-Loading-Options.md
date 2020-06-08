@@ -34,12 +34,12 @@ app.hire1.column=4
 #app.name1.cc=
 
 ## workbook 2
-#app.name2.excel_file=file:data/workbook2.xlsx
-#app.number2.excel_sheet=1
-#app.name2.column=1
-#app.email2.column=2
-#app.dob2.column=3
-#app.hire2.column=4
+app.name2.excel_file=file:data/workbook2.xlsx
+app.number2.excel_sheet=1
+app.name2.column=1
+app.email2.column=2
+app.dob2.column=3
+app.hire2.column=4
 
 #app.name1.from=donotreply@nowhere.com
 #app.name1.cc=
