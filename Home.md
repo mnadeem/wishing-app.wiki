@@ -16,7 +16,7 @@ Application to send birthday and anniversary wish emails easily and elegantly (D
 
 # Prerequisites
 * Java 8
-* Excel Reports with name, email, dob and hire date columns
+* Excel file with name, email, dob and hire date columns
 
 # Getting Started
 ### Step 1: Download
