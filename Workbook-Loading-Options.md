@@ -22,7 +22,7 @@ In this case `app.count.excel_files=2` should be defined in your `application.pr
 * `app.hire<index>.column` : Column index for hire date column, these cells should be **date** and **not text** (at least one of dob or hire date column is required)
 
 
-![](docs/column_mapping.png)
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/column_mapping.png)
 
 
 **Note** : **Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
