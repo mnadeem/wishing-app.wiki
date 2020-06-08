@@ -21,6 +21,12 @@ spring.mail.test-connection=false
 spring.mail.properties.mail.smtp.auth=true
 spring.mail.properties.mail.smtp.starttls.enable=true
 ```
+### For corporate you may specify the following minimal configurations
+```
+spring.mail.host=<corporte_host>
+spring.mail.port=<corporate_port>
+spring.mail.protocol=smtp
+```
 
 ## Application Level Configurations
 
