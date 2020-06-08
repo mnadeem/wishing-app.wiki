@@ -1,5 +1,5 @@
 # Wishing Application
-Application to send birthday and anniversary wish emails elegantly.
+Application to send birthday and anniversary wish emails easily and elegantly (Download and go).
 
 # Why
 * Does it job (Sending Birthday and anniversary email wishes) very elegantly
