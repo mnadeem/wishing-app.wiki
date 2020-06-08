@@ -62,6 +62,9 @@ For example, following would kick off the job daily at **12:30**
 ```
 app.schedule.corn = 0 30 12 * * ?
 ```
+Here is how keys are mapped to excel columns
+
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/column_mapping.png)
 
 ### Step 2: Go
 
