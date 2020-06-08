@@ -1,18 +1,19 @@
 Application to send birthday and anniversary wish emails easily and elegantly (Download, Configure and go).
 
 # Why
-* Does it job (Sending Birthday and anniversary email wishes) very elegantly
-* Highly Configurable : Load multiple workbooks, specify columns to load, different email details (from, cc) for each workbook, supports multiple LOBs within org
-* Randomly choose images from different buckets (birthday and anniversary, anniversary duration)
-* Support multiple SMTP servers: Gmail, hotmail, yahoo even corporate
-* Run anywhere in local and in cloud, as docker container or as plain application
-* Low footprint does not require database, S3, Nas storage or Web server
-* Good Coding practices have been followed to allow for extension easily
-* Robust documentation to kick started easily
-* Download Configure and Run
-* Customize When the job runs
-* Different ways of loading workbook
-* Only open-source application in this area
+1. Does it job (Sending Birthday and anniversary email wishes) very elegantly
+2. Highly Configurable : Load multiple workbooks, specify columns to load, different email details (from, cc) for each workbook, supports multiple LOBs within org
+3. Randomly choose images from different buckets (birthday and anniversary, anniversary duration)
+4. Support multiple SMTP servers: Gmail, hotmail, yahoo even corporate
+5. Run anywhere in local and in cloud, as docker container or as plain application
+6. Low footprint does not require database, S3, Nas storage or Web server
+7. Good Coding practices have been followed to allow for extension easily
+8. Robust documentation to kick started easily
+9. Download Configure and Run
+10. Customize When the job runs
+11. Different ways of loading workbook
+12. Only open-source application in this area
+
 
 # Prerequisites
 * Java 8
@@ -54,6 +55,12 @@ spring.mail.debug=true
 
 logging.file.name=logs/wishing-app.log
 ```
+The above configuration would run the job every day at **10:00 AM**, if you want to change the schedule add `app.schedule.corn` the property in `application.properties` for example, following would kick off the job daily at **12:30**
+
+```
+app.schedule.corn = 0 30 12 * * ?
+```
+
 ### Step 2: Go
 
 And that's it, you are good to go. Double click the **wishing-app-2.0.0**
