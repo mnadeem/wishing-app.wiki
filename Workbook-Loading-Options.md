@@ -21,11 +21,36 @@ In this case `app.count.excel_files=2` should be defined in your `application.pr
 * `app.dob<index>.column` : Column  index for **dob** column, these cells should be **date** and **not text** (at least one of dob or hire date column is required)
 * `app.hire<index>.column` : Column index for hire date column, these cells should be **date** and **not text** (at least one of dob or hire date column is required)
 
+```
+## workbook 1
+app.name1.excel_file=file:data/workbook1.xlsx
+app.number1.excel_sheet=1
+app.name1.column=1
+app.email1.column=2
+app.dob1.column=3
+app.hire1.column=4
 
-![](https://github.com/mnadeem/wishing-app/raw/master/docs/column_mapping.png)
+#app.name1.from=donotreply@nowhere.com
+#app.name1.cc=
+
+## workbook 2
+#app.name2.excel_file=file:data/workbook2.xlsx
+#app.number2.excel_sheet=1
+#app.name2.column=1
+#app.email2.column=2
+#app.dob2.column=3
+#app.hire2.column=4
+
+#app.name1.from=donotreply@nowhere.com
+#app.name1.cc=
+
+```
 
 
-**Note** : **Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
+
+#### Note
+**Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
+You may optionally define workbook level configuration for `app.name<index>.from` and `app.name<index>.cc`
 
 ## Various Options
 
