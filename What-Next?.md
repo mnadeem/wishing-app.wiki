@@ -4,3 +4,7 @@
   1. Specific past dates.
   2. Past n number of days, both including and excluding today.
 * Retry on error, for number of times.
+
+## Next 
+
+**[Design](https://github.com/mnadeem/wishing-app/wiki/Design)**
