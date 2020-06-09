@@ -56,11 +56,11 @@ Here is how keys are mapped to excel columns
 
 ### Step 2: Go
 
-And that's it, you are good to go. Double click the **wishing-app-2.0.0**
+And that's it, you are good to go. Double click **wishing-app-2.0.0**, It will run the application in background
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/app_running.png)
 
-Alternatively you can go to command prompt and execute the `java -jar wishing-app-2.0.0.jar` command
+Alternatively you can go to command prompt and execute the `java -jar wishing-app-2.0.0.jar` command to execute it in foreground
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/app_cp.png)
 
