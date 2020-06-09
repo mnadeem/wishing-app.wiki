@@ -13,6 +13,12 @@ We can even make it start after application boot
 
 ## Locally on Docker
 
+We can even use `docker run -dit --restart unless-stopped` option to make sure application starts after every boot.
+
+## Eclipse
+
+For development purpose we can run from eclipse as well.
+`WishingApplication` ==> Run As :running: ==> Java Application	
 
 ## Next 
 
