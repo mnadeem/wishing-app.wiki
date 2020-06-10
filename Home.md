@@ -1,6 +1,6 @@
 Application to send birthday and anniversary wish emails easily and elegantly (Download, Configure and go).
 
-Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Getting-Started)*** to get started.
+## Guides
 
 1. [Getting Started](https://github.com/mnadeem/wishing-app/wiki/Getting-Started)
 2. [Customizing Images](https://github.com/mnadeem/wishing-app/wiki/Custom-wish-images-for-birthday-and-anniversary)
