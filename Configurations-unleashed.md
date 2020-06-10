@@ -36,6 +36,7 @@ spring.mail.protocol=smtp
 * `app.pool.thread.max_size` : Defines the max thread pool size for scheduler, default is 10
 * `app.mailer.birthday.enabled` : Define weather birthday mailers should be sent, default is true.
 * `app.mailer.anniversary.enabled` : Define weather anniversary mailers should be sent, default is true.
+* `app.mail.expire_after_days` : An Integer property to add expiration header to emails
 
 ## Logging Level Configurations
 
