@@ -15,8 +15,33 @@ We can even make it start after application boot
 
 We can even use `docker run -dit --restart unless-stopped` option to make sure application starts after every boot.
 
-Create folder 
+### Create folder and files
+ 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/docker_app.jpg)
+
+#### Dockerfile 
+```
+FROM openjdk:8-jdk-alpine
+
+MAINTAINER Mohammad Nadeem
+
+# Refer to Maven build -> finalName
+ARG JAR_FILE=wishing-app*.jar
+
+# cd /opt/app
+WORKDIR /opt/app
+
+# cp target/spring-boot-web.jar /opt/app/wishing-app.jar
+COPY ${JAR_FILE} wishing-app.jar
+COPY population_report.xlsx population_report.xlsx
+COPY application.properties application.properties
+
+# java -jar /opt/app/wishing-app.jar
+ENTRYPOINT ["java","-jar","wishing-app.jar"]
+```
+
+#### Config and data file
+Add application.properties and excel file
 
 ## Eclipse
 
