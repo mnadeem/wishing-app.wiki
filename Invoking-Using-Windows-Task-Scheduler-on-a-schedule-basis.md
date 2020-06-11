@@ -1,4 +1,10 @@
-If you just want to execute the task once and manage the schedule externally (Windows Task Scheduler Or Unix Cron Job) then you have to set `app.schedule.externally_managed=true` in `application.properties` and make sure External source triggers execution on a regular basis daily. In this case we would use Windows Task Scheduler
+If you just want to execute the task once and manage the schedule externally (Windows Task Scheduler Or Unix Cron Job) then you have to set `app.schedule.externally_managed=true` in `application.properties` and make sure External source triggers execution on a regular basis daily. In this case we would use Windows Task Scheduler which would invoke wishing application on a regular basis.
+
+### Step 0 : Setup
+
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/app_running.png)
+
+Add `app.schedule.externally_managed=true` in `application.properties` 
 
 ### Step 1: Create a New Task
 
