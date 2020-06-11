@@ -14,8 +14,6 @@ Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windo
 Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windows-Task-Scheduler-At-Startup)*** If you would like to invoke wishing app at startup (Windows Task Scheduler), and let the application manage the schedules
 
 
-We can even make it start after application boot
-
 ## Locally on Docker
 
 
