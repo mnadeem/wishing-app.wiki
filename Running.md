@@ -9,6 +9,8 @@ Since it is spring boot application it can be deployed on cloud
 - [x] Using `java -jar`command (foreground)
 - [x] Double clicking (background)
 
+Refer [this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windows-Task-Scheduler-on-a-schedule-basis) If you would like to invoke wishing app externally (Windows Task Scheduler), that is scheduling part is externally managed.
+
 We can even make it start after application boot
 
 ## Locally on Docker
