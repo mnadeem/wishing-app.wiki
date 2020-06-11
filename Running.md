@@ -13,7 +13,6 @@ We can even make it start after application boot
 
 ## Locally on Docker
 
-We can even use `docker run -dit --restart unless-stopped` option to make sure application starts after every boot.
 
 ### Create folder and files
  
@@ -76,6 +75,8 @@ E:\wishing-docker-app>docker logs 1e5d92f3d01a3f1ff7841be639fc07641dc1575694afb6
 2020-06-10 17:03:14.926  INFO 1 --- [           main] c.g.mnadeem.wishing.WishingApplication   : No active profile set, falling back to default profiles: default
 2020-06-10 17:03:15.460 TRACE 1 --- [           main] c.g.m.w.s.DefaultWishingDataService      : Stop on load error : false
 ```
+
+We can even use `docker run -dit --restart unless-stopped` option to make sure application starts after every boot.
 
 ## Eclipse
 
