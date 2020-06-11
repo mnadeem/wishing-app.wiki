@@ -37,6 +37,7 @@ spring.mail.protocol=smtp
 * `app.mailer.birthday.enabled` : Define weather birthday mailers should be sent, default is true.
 * `app.mailer.anniversary.enabled` : Define weather anniversary mailers should be sent, default is true.
 * `app.mail.expire_after_days` : An Integer property to add expiration header to emails
+* `app.schedule.externally_managed` : Defaults to false, which means schedules are managed internally, it can be set to true (If you run as standalone, and want to manage the trigger externally), if you are planning to use Task Scheduler (Windows) or Cron in Unix
 
 ## Logging Level Configurations
 
