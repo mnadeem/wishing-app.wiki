@@ -1,4 +1,4 @@
-If you just want to execute the task once and manage the schedule externally (Windows Task Scheduler Or Unix Cron Job) then you have to set `app.schedule.externally_managed=true` in `application.properties` and make sure External source triggers execution on a regular basis daily. In this case we would use Windows Task Scheduler which would invoke wishing application on a regular basis.
+If you want to make sure the application runs in windows irrespective of system restarts then `app.schedule.externally_managed=false` in `application.properties` (Or remove this property since default is Application managed)
 
 ### Step 0 : Setup
 
@@ -31,9 +31,7 @@ Provide details
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wtss_task_details.jpg)
 
-Application invoked and shut down
 
-![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_log.png)
 
 
 
