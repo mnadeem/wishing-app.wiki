@@ -11,3 +11,4 @@
 10. Customize When the job runs
 11. Different ways of loading workbook
 12. Only open-source application in this area
+13. Schedule can be managed internally (Application keeps running, and schedules are managed internally) or externally (Application runs, process and shutdown, external program should keep on executing the application on schedule basis)
