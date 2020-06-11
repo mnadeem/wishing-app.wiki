@@ -31,4 +31,6 @@ Provide details
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_task_details.png)
 
-![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_logs.png)
+Application invoked and shut down
+
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_log.png)
