@@ -6,7 +6,8 @@ Since it is spring boot application it can be deployed on cloud
 - [x] Deployed on Kubernetes cluster
 
 ## Command Line locally
-- [x] Using `java -jar`command (foreground)
+- [x] Using `java -jar`command on a command prompt (foreground)
+- [x] Using `java -jar`command on using invocation utilities like Windows Task scheduler or Unix Cron (background)
 - [x] Double clicking (background)
 
 Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windows-Task-Scheduler-on-a-schedule-basis)*** If you would like to invoke wishing app externally (Windows Task Scheduler), that is scheduling part is externally managed.
