@@ -30,3 +30,5 @@ Provide details
 ### Step 5: View Task Details
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_task_details.png)
+
+![](https://github.com/mnadeem/wishing-app/raw/master/docs/wts_logs.png)
