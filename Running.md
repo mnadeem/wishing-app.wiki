@@ -10,6 +10,10 @@ Since it is spring boot application it can be deployed on cloud
 - [x] Using `java -jar`command on using invocation utilities like Windows Task scheduler or Unix Cron (background)
 - [x] Double clicking (background)
 
+Running using `java -jar` command
+![](https://raw.githubusercontent.com/mnadeem/wishing-app/master/docs/app_cp.png)
+
+
 Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windows-Task-Scheduler-on-a-schedule-basis)*** If you would like to invoke wishing app externally (Windows Task Scheduler), that is scheduling part is externally managed.
 
 Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Invoking-Using-Windows-Task-Scheduler-At-Startup)*** If you would like to invoke wishing app at startup (Windows Task Scheduler), and let the application manage the schedules
