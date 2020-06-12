@@ -14,6 +14,7 @@ Click Create
 
 Provide details
 
+Configure for **Windows 10** is important
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wtss_general.jpg)
 
 ### Step 2: Trigger Details
@@ -21,10 +22,11 @@ Provide details
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wtss_triggers.jpg)
 
 ### Step 3: Action Details
+
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wtss_actions.jpg)
 
 ### Step 4: Actions
-
+Make sure all the checkboxes are unchecked as shown below, **this is important**
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/wtss_conditions.jpg)
 
 ### Step 5: View Task Details
