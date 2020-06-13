@@ -13,3 +13,4 @@
 12. Only open-source application in this area
 13. Schedule can be managed internally (Application keeps running, and schedules are managed internally) or externally (Application runs, process and shutdown, external program should keep on executing the application on schedule basis)
 14. As an example project for best practices and Learning/Training
+15. Belated Birthday wish support (in case if for some reason wish was not sent for a given day)
