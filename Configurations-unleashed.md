@@ -40,8 +40,8 @@ spring.mail.protocol=smtp
 * `app.schedule.externally_managed` : Defaults to false, which means schedules are managed internally, it can be set to true (If you run as standalone, and want to manage the trigger externally), if you are planning to use Task Scheduler (Windows) or Cron in Unix
 * Belated related configurations : 
   1. `app.belated.date_format` : Examples `yyyy-MM-dd, yyyy/MM/dd , d/MM/yyyy , dd/MM/yyyy  , dd-MM-yyyy  dd-MMM-yyyy `
-  2. `app.belated.dates`  : Comma separated dates, 2020-06-16,2020-06-17,2020-06-18 (Assuming date format is `app.belated.date_format = yyyy-MM-dd`)
-  3. `app.belated.max.back_days` : Default is 10 days, any dates before this would be ignored
+  2. `app.belated.dates`  : Comma separated dates, 2020-06-16, 2020-06-17, 2020-06-18 (Assuming date format is `app.belated.date_format = yyyy-MM-dd`)
+  3. `app.belated.max.back_days` : Default is 10 days, any date before this would be ignored
 
 ## Logging Level Configurations
 
