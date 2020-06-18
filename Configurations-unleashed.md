@@ -38,6 +38,7 @@ spring.mail.protocol=smtp
 * `app.mailer.anniversary.enabled` : Define weather anniversary mailers should be sent, default is true.
 * `app.mail.expire_after_days` : An Integer property to add expiration header to emails
 * `app.schedule.externally_managed` : Defaults to false, which means schedules are managed internally, it can be set to true (If you run as standalone, and want to manage the trigger externally), if you are planning to use Task Scheduler (Windows) or Cron in Unix
+* Belated related configurations : `app.belated.date_format`, `app.belated.dates` and `app.belated.max.back_days`
 
 ## Logging Level Configurations
 
