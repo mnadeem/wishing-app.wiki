@@ -42,6 +42,7 @@ spring.mail.protocol=smtp
   1. `app.belated.date_format` : Examples `yyyy-MM-dd, yyyy/MM/dd , d/MM/yyyy , dd/MM/yyyy  , dd-MM-yyyy  dd-MMM-yyyy `
   2. `app.belated.dates`  : Comma separated dates, 2020-06-16, 2020-06-17, 2020-06-18 (Assuming date format is `app.belated.date_format = yyyy-MM-dd`)
   3. `app.belated.max.back_days` : Default is 10 days, any date before this would be ignored
+  4. `app.belated.prefix` : Default is empty string, Can be set to values like `Belated : `
 
 ## Logging Level Configurations
 
