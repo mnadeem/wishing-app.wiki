@@ -21,7 +21,7 @@ Create `application.properties` file under WISHING_APP_HOME as follows
 
 ```
 ## workbook 1
-app.name1.excel_file=file:population_report.xlsx
+app.name1.wish_file=file:population_report.xlsx
 app.number1.excel_sheet=1
 app.name1.column=1
 app.email1.column=2
