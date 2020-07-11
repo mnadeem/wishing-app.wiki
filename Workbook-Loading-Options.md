@@ -11,8 +11,8 @@ In this case `app.count.wish_files=2` should be defined in your `application.pro
 ### Workbook level keys
 
 * `app.count.wish_files` : Number of wish files to load
-* `app.name<index>.wish_file` : Name of the wish file at <index>, could csv or xlsx
-* `app.number<index>.excel_sheet` : Excel sheet number in the given workbook at <index>, default is 1, applicable to excel files only
+* `app.name<index>.wish_file` : Name of the wish file at [index], could csv or xlsx
+* `app.number<index>.excel_sheet` : Excel sheet number in the given workbook at [index], default is 1, applicable to excel files only
 
 ### Column level keys in a given sheet
 
