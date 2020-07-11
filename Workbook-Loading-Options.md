@@ -24,6 +24,7 @@ In this case `app.count.wish_files=2` should be defined in your `application.pro
 * `app.hire<index>.date_format` : Date format of hire in csv file, default is yyyy-MM-dd
 
 ```
+app.count.wish_files=2
 ## workbook 1
 app.name1.wish_file=file:data/workbook1.xlsx
 app.number1.excel_sheet=1
@@ -55,6 +56,7 @@ app.dob2.date_format=dd-MM-yyyy
 #### Note
 1. **Email** and **date** (Either dob or hire date) combination uniquely identify a wish.
 2. You may optionally define workbook level configuration for `app.name<index>.from` and `app.name<index>.cc`
+3. In the image below, newer release supports `app.count.wish_files` instead of `app.count.excel_files`
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/workbook_configurations.png)
 
