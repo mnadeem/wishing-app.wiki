@@ -20,6 +20,8 @@ In this case `app.count.wish_files=2` should be defined in your `application.pro
 * `app.email<index>.column` : Column index for **email** column (mandatory) 
 * `app.dob<index>.column` : Column  index for **dob** column, these cells should be **date** and **not text** (at least one of dob or hire date column is required)
 * `app.hire<index>.column` : Column index for hire date column, these cells should be **date** and **not text** (at least one of dob or hire date column is required)
+* `app.dob<index>..date_format` :
+* `app.hire<index>..date_format` :
 
 ```
 ## workbook 1
