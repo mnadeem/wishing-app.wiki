@@ -4,7 +4,7 @@ Under WISHING_APP_HOME lets create data folder.
 
 Under **WISHING_APP_HOME/data** folder lets add all the worksheets you have
 
-Lets say you have got two files to load, and those files are **workbook1.xlsx** and **workbook2.xlsx**
+Lets say you have got two files to load, and those files are **workbook1.xlsx** and **workbook2.csv**
 
 In this case `app.count.wish_files=2` should be defined in your `application.properties`
 
