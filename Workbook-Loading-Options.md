@@ -6,13 +6,13 @@ Under **WISHING_APP_HOME/data** folder lets add all the worksheets you have
 
 Lets say you have got two files to load, and those files are **workbook1.xlsx** and **workbook2.xlsx**
 
-In this case `app.count.excel_files=2` should be defined in your `application.properties`
+In this case `app.count.wish_files=2` should be defined in your `application.properties`
 
 ### Workbook level keys
 
-* `app.count.excel_files` : Number of excel files to load
-* `app.name<index>.excel_file` : Name of the excel file at <index>
-* `app.number<index>.excel_sheet` : Excel sheet number in the given workbook at <index>
+* `app.count.wish_files` : Number of wish files to load
+* `app.name<index>.wish_file` : Name of the wish file at <index>, could csv or xlsx
+* `app.number<index>.excel_sheet` : Excel sheet number in the given workbook at <index>, default is 1, applicable to excel files only
 
 ### Column level keys in a given sheet
 
@@ -23,7 +23,7 @@ In this case `app.count.excel_files=2` should be defined in your `application.pr
 
 ```
 ## workbook 1
-app.name1.excel_file=file:data/workbook1.xlsx
+app.name1.wish_file=file:data/workbook1.xlsx
 app.number1.excel_sheet=1
 app.name1.column=1
 app.email1.column=2
@@ -34,12 +34,14 @@ app.hire1.column=4
 #app.name1.cc=
 
 ## workbook 2
-app.name2.excel_file=file:data/workbook2.xlsx
+app.name2.wish_file=file:data/workbook2.csv
 app.number2.excel_sheet=1
 app.name2.column=1
 app.email2.column=2
 app.dob2.column=3
 app.hire2.column=4
+app.hire2.date_format=dd-MM-yyyy
+app.dob2.date_format=dd-MM-yyyy
 
 #app.name2.from=donotreply@nowhere.com
 #app.name2.cc=
