@@ -9,7 +9,7 @@ Refer ***[this](https://github.com/mnadeem/wishing-app/wiki/Why-Wishing-Applicat
 
 # Steps
 ### Step 1: Download
-Download the [binary](https://github.com/mnadeem/wishing-app/releases/tag/v2.0_release) from the release and place it under a folder ( `E:\wishing-app` for example) lets call it **WISHING_APP_HOME**
+Download the [binary](https://github.com/mnadeem/wishing-app/releases/tag/v2.1) from the release and place it under a folder ( `E:\wishing-app` for example) lets call it **WISHING_APP_HOME**
 
 ![](https://github.com/mnadeem/wishing-app/raw/master/docs/initial_app.png)
 
